@@ -321,3 +321,121 @@ footer {
     font-size: 13px;
     opacity: 0.6;
 }
+
+.accent {
+    color: #ff7a18;
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 500;
+    color: #ff7a18;
+    margin-bottom: 24px;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.availability-dot {
+    width: 9px;
+    height: 9px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(34, 197, 94, 0.5);
+}
+
+.btn {
+    text-decoration: none;
+}
+
+/* HERO LAYOUT */
+
+#home {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 80px;
+    padding: 40px 0;
+}
+
+/* DEVELOPER CARD */
+
+.developer-card {
+    background: #111;
+    border: 1px solid #262626;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.editor-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+    border-bottom: 1px solid #262626;
+    color: #888;
+    font-size: 13px;
+}
+
+.editor-dots {
+    display: flex;
+    gap: 8px;
+}
+
+.editor-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.editor-dots .red {
+    background: #ff5f57;
+}
+
+.editor-dots .yellow {
+    background: #febc2e;
+}
+
+.editor-dots .green {
+    background: #28c840;
+}
+
+.developer-code {
+    padding: 28px;
+    color: #ff9b50;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-x: auto;
+}
+
+.developer-code code {
+    font-family: Consolas, monospace;
+}
+
+/* RESUME BUTTONS */
+
+.resume-box {
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+/* RESPONSIVE HERO */
+
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
