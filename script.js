@@ -24,10 +24,11 @@ function showPage(id) {
 
     window.scrollTo({
         top: 0,
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-            ? "auto"
-            : "smooth"
+        behavior: window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches ? "auto" : "smooth"
     });
+
 }
 
 // ========================================
@@ -38,45 +39,117 @@ const nav = document.getElementById("navbar");
 
 window.addEventListener("scroll", () => {
 
-    if (!document.body.classList.contains("contact-active")) {
-
-        nav.classList.toggle(
-            "scrolled",
-            window.scrollY > 80
-        );
-
-    }
+    nav.classList.toggle(
+        "scrolled",
+        window.scrollY > 80 &&
+        !document.body.classList.contains("contact-active")
+    );
 
 });
 
 // ========================================
-// LOCAL TIME
+// UK LOCAL TIME
 // ========================================
+
+const timeElement = document.getElementById("time");
 
 function updateTime() {
 
-    document.getElementById("time").textContent =
-        new Date().toLocaleTimeString([], {
+    timeElement.textContent = new Date().toLocaleTimeString(
+        "en-GB",
+        {
+            timeZone: "Europe/London",
             hour: "2-digit",
-            minute: "2-digit"
-        });
+            minute: "2-digit",
+            hour12: true
+        }
+    ).toUpperCase();
 
 }
 
-setInterval(updateTime, 1000);
-
 updateTime();
 
+setInterval(updateTime, 1000);
+
 // ========================================
-// THEME TOGGLE
+// AUTOMATIC COPYRIGHT YEAR
 // ========================================
 
-const toggle = document.getElementById("themeToggle");
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 
-toggle.addEventListener("change", () => {
+// ========================================
+// THEME SWITCH
+// ========================================
 
-    document.body.classList.remove("dark", "light");
+const themeToggle = document.getElementById("themeToggle");
 
-    document.body.classList.add(toggle.value);
+function applyTheme(theme) {
+
+    const isDark = theme === "dark";
+
+    document.body.classList.toggle("dark", isDark);
+    document.body.classList.toggle("light", !isDark);
+
+    themeToggle.setAttribute(
+        "aria-checked",
+        String(isDark)
+    );
+
+    themeToggle.title = isDark
+        ? "Switch to light mode"
+        : "Switch to dark mode";
+
+}
+
+// ========================================
+// LOAD SAVED THEME
+// ========================================
+
+let savedTheme = "dark";
+
+try {
+
+    const storedTheme = localStorage.getItem("portfolio-theme");
+
+    if (storedTheme === "light" || storedTheme === "dark") {
+        savedTheme = storedTheme;
+    }
+
+} catch (error) {
+
+    console.warn("Theme storage is unavailable.");
+
+}
+
+applyTheme(savedTheme);
+
+// ========================================
+// HANDLE THEME SWITCH CLICK
+// ========================================
+
+themeToggle.addEventListener("click", () => {
+
+    const currentTheme =
+        document.body.classList.contains("dark")
+            ? "dark"
+            : "light";
+
+    const newTheme =
+        currentTheme === "dark"
+            ? "light"
+            : "dark";
+
+    applyTheme(newTheme);
+
+    try {
+
+        localStorage.setItem("portfolio-theme", newTheme);
+
+    } catch (error) {
+
+        console.warn("Unable to save theme preference.");
+
+    }
 
 });

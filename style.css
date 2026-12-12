@@ -18,11 +18,17 @@ body {
 
 body.light {
     background: #f5f5f5;
-    color: #000;
+    color: #111;
 }
 
 .accent {
     color: #ff7a18;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #ff7a18;
+    outline-offset: 4px;
 }
 
 /* ========================================
@@ -198,7 +204,7 @@ h1 {
 }
 
 /* ========================================
-   JAVA DEVELOPER PROFILE CARD
+   JAVA DEVELOPER PROFILE
 ======================================== */
 
 .developer-card {
@@ -266,8 +272,6 @@ h1 {
     font-family: Consolas, "Courier New", monospace;
 }
 
-/* JAVA SYNTAX HIGHLIGHTING */
-
 .java-keyword {
     color: #cf8e6d;
 }
@@ -276,10 +280,7 @@ h1 {
     color: #6aab73;
 }
 
-.java-class {
-    color: #56a8f5;
-}
-
+.java-class,
 .java-method {
     color: #56a8f5;
 }
@@ -288,8 +289,6 @@ h1 {
     color: #7a8b75;
     font-style: italic;
 }
-
-/* CODE SCROLLBAR */
 
 .developer-code::-webkit-scrollbar {
     height: 6px;
@@ -512,69 +511,246 @@ h1 {
 
 footer {
     display: grid;
-    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-columns: 1.4fr 0.8fr 1fr;
     gap: 40px;
-    padding: 60px 80px 40px;
-    border-top: 1px solid #222;
-    position: relative;
+    padding: 60px 80px 24px;
+    border-top: 1px solid #262626;
 }
+
+.footer-left h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.footer-left p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-location {
+    display: block;
+    color: #999;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.footer-heading {
+    color: #888;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+/* ========================================
+   SOCIAL MEDIA BUTTONS
+======================================== */
 
 .socials {
     display: flex;
-    gap: 18px;
-    margin-top: 14px;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.socials a {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #141414;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .socials img {
     width: 22px;
     height: 22px;
-    opacity: 0.7;
+    object-fit: contain;
+    transition: transform 0.25s ease;
 }
 
-.socials img:hover {
-    opacity: 1;
+.socials a:hover {
+    transform: translateY(-4px);
+    border-color: #ff7a18;
+    background: #1c1c1c;
+    box-shadow: 0 5px 18px rgba(255, 122, 24, 0.15);
 }
 
-.footer-middle a {
+.socials a:hover img {
+    transform: scale(1.12);
+}
+
+/* ========================================
+   FOOTER NAVIGATION
+======================================== */
+
+.footer-middle button {
     display: block;
-    margin: 10px 0;
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 14px;
+    text-align: left;
     cursor: pointer;
-    opacity: 0.7;
+    margin: 12px 0;
+    transition: color 0.2s ease,
+    transform 0.2s ease;
 }
 
-.footer-middle a:hover {
-    opacity: 1;
+.footer-middle button:hover {
+    color: #ff7a18;
+    transform: translateX(4px);
 }
+
+/* ========================================
+   FOOTER STATUS BOXES
+======================================== */
 
 .footer-right {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
+    max-width: 300px;
+    width: 100%;
+    justify-self: end;
+}
+
+.footer-right .footer-heading {
+    margin-bottom: 6px;
 }
 
 .status-box {
-    border: 1px solid #333;
-    padding: 10px 14px;
-    width: fit-content;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
+    min-height: 48px;
+    padding: 12px 16px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.status-icon {
+    width: 18px;
+    height: 18px;
+    color: #999;
+    flex-shrink: 0;
+}
+
+.status-label {
+    color: #999;
+}
+
+#time {
+    margin-left: auto;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
 }
 
 .dot {
-    width: 10px;
-    height: 10px;
-    background: #00ff88;
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    background: #22c55e;
     border-radius: 50%;
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
 }
 
-.copyright {
+.work {
+    color: #86dba2;
+}
+
+/* ========================================
+   ANIMATED THEME SWITCH
+======================================== */
+
+.theme-box {
+    justify-content: space-between;
+}
+
+.theme-switch {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80px;
+    height: 38px;
+    flex-shrink: 0;
+    padding: 4px;
+    background: #202020;
+    border: 1px solid #363636;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.theme-slider {
     position: absolute;
-    bottom: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 13px;
-    opacity: 0.6;
+    top: 3px;
+    left: 4px;
+    width: 30px;
+    height: 30px;
+    background: #ff7a18;
+    border-radius: 50%;
+    transform: translateX(40px);
+    box-shadow: 0 0 12px rgba(255, 122, 24, 0.3);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.theme-icon {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    color: #777;
+    transition: color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.theme-icon svg {
+    width: 17px;
+    height: 17px;
+}
+
+body.dark .moon-icon {
+    color: #111;
+}
+
+.theme-switch:hover {
+    border-color: #ff7a18;
+}
+
+.theme-switch:hover .theme-icon {
+    transform: scale(1.08);
+}
+
+/* ========================================
+   COPYRIGHT
+======================================== */
+
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    border-top: 1px solid #222;
+    padding-top: 24px;
+    color: #777;
+    font-size: 12px;
 }
 
 /* ========================================
@@ -654,6 +830,62 @@ body.light .submit-btn {
     color: #fff;
 }
 
+body.light .hero-title,
+body.light .section-label {
+    color: #b45309;
+}
+
+body.light footer,
+body.light .copyright {
+    border-color: #ddd;
+}
+
+body.light .footer-left p,
+body.light .footer-location,
+body.light .footer-heading,
+body.light .footer-middle button,
+body.light .status-label {
+    color: #666;
+}
+
+body.light .footer-middle button:hover {
+    color: #b45309;
+}
+
+body.light .socials a,
+body.light .status-box {
+    background: #fff;
+    border-color: #ddd;
+}
+
+body.light .socials a:hover {
+    background: #fff7ed;
+    border-color: #ff7a18;
+}
+
+body.light .work {
+    color: #15803d;
+}
+
+body.light .theme-switch {
+    background: #e5e5e5;
+    border-color: #ccc;
+}
+
+body.light .theme-slider {
+    transform: translateX(0);
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+body.light .sun-icon {
+    color: #d97706;
+}
+
+body.light .moon-icon {
+    color: #777;
+}
+
 /* ========================================
    RESPONSIVE DESIGN
 ======================================== */
@@ -688,7 +920,11 @@ body.light .submit-btn {
 
     footer {
         grid-template-columns: 1fr 1fr;
-        padding: 40px 40px 60px;
+        padding: 40px 40px 24px;
+    }
+
+    .footer-right {
+        justify-self: start;
     }
 
 }
@@ -766,7 +1002,12 @@ body.light .submit-btn {
 
     footer {
         grid-template-columns: 1fr;
-        padding: 40px 24px 60px;
+        padding: 40px 24px 24px;
+        gap: 32px;
+    }
+
+    .footer-right {
+        max-width: 100%;
     }
 
 }
