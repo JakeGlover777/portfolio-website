@@ -283,34 +283,814 @@
 
     </section>
 
+
     <!-- PROJECTS -->
     <section class="page" id="projects">
 
-        <h2>Projects</h2>
+        <div class="projects-header">
+            <span class="section-label">MY WORK</span>
 
-        <div class="projects-grid">
+            <h2 class="section-title">
+                Featured Projects<span class="accent">.</span>
+            </h2>
 
-            <div class="project-card">
-                <span class="project-tag">Template</span>
-                <h3>Chat Application</h3>
-                <p>Real-time Java chat app using WebSockets.</p>
-            </div>
+            <p class="section-description">
+                A collection of software engineering projects exploring
+                backend systems, artificial intelligence and financial technology.
+            </p>
+        </div>
 
-            <div class="project-card">
-                <span class="project-tag">Template</span>
-                <h3>Trading Analytics Tool</h3>
-                <p>Tick-based futures analytics platform.</p>
-            </div>
+        <div class="portfolio-grid">
 
-            <div class="project-card">
-                <span class="project-tag">Template</span>
-                <h3>Portfolio Website</h3>
-                <p>Single-page site built with vanilla JS.</p>
-            </div>
+            <!-- TRAFFIC SIMULATION ENGINE -->
+            <article class="portfolio-card portfolio-featured">
+
+                <div class="portfolio-card-header">
+
+                <span class="portfolio-category">
+                    01 / FLAGSHIP PROJECT
+                </span>
+
+                    <a href="https://github.com/JakeGlover777/Traffic-Simulation-Engine"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Traffic Simulation Engine GitHub repository">
+
+                        <i class="devicon-github-original"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- TRAFFIC SIMULATION GRAPHIC -->
+                <div class="portfolio-visual traffic-preview">
+
+                    <svg viewBox="0 0 800 240"
+                         role="img"
+                         aria-label="Illustration of a traffic simulation">
+
+                        <rect width="800" height="240"
+                              rx="10" fill="#181818"/>
+
+                        <!-- ROADS -->
+                        <g fill="#292929">
+                            <rect x="15" y="15" width="770" height="60" rx="4"/>
+                            <rect x="15" y="90" width="770" height="60" rx="4"/>
+                            <rect x="15" y="165" width="770" height="60" rx="4"/>
+                        </g>
+
+                        <!-- ROAD MARKINGS -->
+                        <g stroke="#777"
+                           stroke-width="2"
+                           stroke-dasharray="20 14">
+
+                            <line x1="15" y1="82" x2="785" y2="82"/>
+                            <line x1="15" y1="157" x2="785" y2="157"/>
+
+                        </g>
+
+                        <!-- LANE ONE -->
+                        <g class="traffic-car lane-one">
+
+                            <rect x="50" y="30" width="58" height="30"
+                                  rx="7" fill="#ff7a18"/>
+
+                            <rect x="60" y="35" width="12" height="20"
+                                  rx="3" fill="#8c440e"/>
+
+                            <rect x="260" y="30" width="90" height="30"
+                                  rx="7" fill="#537b9f"/>
+
+                            <rect x="270" y="35" width="14" height="20"
+                                  rx="3" fill="#294459"/>
+
+                            <rect x="525" y="30" width="56" height="30"
+                                  rx="7" fill="#b5b5b5"/>
+
+                            <rect x="535" y="35" width="12" height="20"
+                                  rx="3" fill="#555"/>
+
+                        </g>
+
+                        <!-- LANE TWO -->
+                        <g class="traffic-car lane-two">
+
+                            <rect x="125" y="105" width="60" height="30"
+                                  rx="7" fill="#6eaa80"/>
+
+                            <rect x="135" y="110" width="12" height="20"
+                                  rx="3" fill="#345b40"/>
+
+                            <rect x="430" y="105" width="100" height="30"
+                                  rx="7" fill="#999"/>
+
+                            <rect x="440" y="110" width="14" height="20"
+                                  rx="3" fill="#444"/>
+
+                            <rect x="680" y="105" width="58" height="30"
+                                  rx="7" fill="#ff7a18"/>
+
+                            <rect x="690" y="110" width="12" height="20"
+                                  rx="3" fill="#8c440e"/>
+
+                        </g>
+
+                        <!-- LANE THREE -->
+                        <g class="traffic-car lane-three">
+
+                            <rect x="75" y="180" width="85" height="30"
+                                  rx="7" fill="#537b9f"/>
+
+                            <rect x="85" y="185" width="14" height="20"
+                                  rx="3" fill="#294459"/>
+
+                            <rect x="350" y="180" width="60" height="30"
+                                  rx="7" fill="#ff7a18"/>
+
+                            <rect x="360" y="185" width="12" height="20"
+                                  rx="3" fill="#8c440e"/>
+
+                            <rect x="590" y="180" width="68" height="30"
+                                  rx="7" fill="#b5b5b5"/>
+
+                            <rect x="600" y="185" width="12" height="20"
+                                  rx="3" fill="#555"/>
+
+                        </g>
+
+                    </svg>
+
+                </div>
+
+                <div class="portfolio-content">
+
+                    <div class="portfolio-title-row">
+
+                        <h3>Traffic Simulation Engine</h3>
+
+                        <span class="portfolio-status">
+                        <span class="portfolio-status-dot"></span>
+                        In Development
+                    </span>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        A modular traffic simulation engine with real-time
+                        vehicle behaviour, REST API integration, persistent
+                        data storage and automated testing.
+                    </p>
+
+                    <div class="portfolio-technologies">
+
+                    <span>
+                        <i class="devicon-java-plain colored"></i>
+                        Java 25
+                    </span>
+
+                        <span>
+                        <i class="devicon-spring-original colored"></i>
+                        Spring Boot
+                    </span>
+
+                        <span>
+                        <i class="devicon-postgresql-plain colored"></i>
+                        PostgreSQL
+                    </span>
+
+                        <span>
+                        <i class="devicon-docker-plain colored"></i>
+                        Docker
+                    </span>
+
+                        <span>
+                        <i class="devicon-java-plain colored"></i>
+                        JavaFX
+                    </span>
+
+                        <span>
+                        <i class="devicon-junit-plain colored"></i>
+                        JUnit
+                    </span>
+
+                        <span>
+                        <i class="devicon-githubactions-plain colored"></i>
+                        GitHub Actions
+                    </span>
+
+                        <span>
+                        <i class="devicon-maven-plain colored"></i>
+                        Maven
+                    </span>
+
+                    </div>
+
+                    <div class="portfolio-actions">
+
+                        <button class="view-project-btn"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="traffic-details"
+                                onclick="toggleProject('traffic-details', this)">
+                            View Project →
+                        </button>
+
+                        <a class="source-code-link"
+                           href="https://github.com/JakeGlover777/Traffic-Simulation-Engine"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="devicon-github-original"></i>
+                            Source Code
+
+                        </a>
+
+                    </div>
+
+                    <div class="portfolio-details"
+                         id="traffic-details"
+                         hidden>
+
+                        <h4>Project Overview</h4>
+
+                        <p>
+                            A Java-based traffic simulation platform designed
+                            to model vehicle movement, traffic flow, congestion
+                            and interactions between vehicles.
+                        </p>
+
+                        <h4>Engineering Highlights</h4>
+
+                        <ul>
+                            <li>Modular object-oriented architecture.</li>
+                            <li>Tick-based simulation lifecycle.</li>
+                            <li>Vehicle acceleration and deceleration modelling.</li>
+                            <li>Traffic statistics and near-collision tracking.</li>
+                            <li>JavaFX real-time visualisation.</li>
+                            <li>Spring Boot REST API integration.</li>
+                            <li>PostgreSQL database persistence.</li>
+                            <li>Docker and Docker Compose containerisation.</li>
+                            <li>JUnit testing and GitHub Actions CI.</li>
+                        </ul>
+
+                        <h4>Architecture &amp; Design</h4>
+
+                        <p>
+                            Separates simulation logic, road management,
+                            vehicle behaviour, configuration and statistics
+                            into dedicated components. This improves
+                            maintainability, testability and extensibility.
+                        </p>
+
+                        <h4>Development Workflow</h4>
+
+                        <p>
+                            Developed using Git feature branches, pull
+                            requests, automated testing and incremental
+                            development.
+                        </p>
+
+                        <h4>Future Development</h4>
+
+                        <p>
+                            Extending the simulation towards more complex
+                            road networks, multiple lanes, intersections,
+                            traffic lights and roundabouts.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- BACKGAMMON AI -->
+            <article class="portfolio-card">
+
+                <div class="portfolio-card-header">
+
+                <span class="portfolio-category">
+                    02 / ARTIFICIAL INTELLIGENCE
+                </span>
+
+                    <a href="https://github.com/JakeGlover777/Backgammon-Ai-player"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Backgammon AI GitHub repository">
+
+                        <i class="devicon-github-original"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- BACKGAMMON GRAPHIC -->
+                <div class="portfolio-visual backgammon-preview">
+
+                    <svg viewBox="0 0 400 210"
+                         role="img"
+                         aria-label="Illustration of a backgammon board">
+
+                        <!-- BOARD -->
+                        <rect width="400" height="210"
+                              rx="10" fill="#604735"/>
+
+                        <rect x="12" y="12" width="376" height="186"
+                              rx="3" fill="#aa8c69"/>
+
+                        <!-- TOP LEFT TRIANGLES -->
+                        <g fill="#e7cba4">
+
+                            <polygon points="18,12 44,12 31,88"/>
+                            <polygon points="78,12 104,12 91,88"/>
+                            <polygon points="138,12 164,12 151,88"/>
+
+                        </g>
+
+                        <g fill="#68472e">
+
+                            <polygon points="48,12 74,12 61,88"/>
+                            <polygon points="108,12 134,12 121,88"/>
+                            <polygon points="168,12 194,12 181,88"/>
+
+                        </g>
+
+                        <!-- TOP RIGHT TRIANGLES -->
+                        <g fill="#e7cba4">
+
+                            <polygon points="212,12 238,12 225,88"/>
+                            <polygon points="272,12 298,12 285,88"/>
+                            <polygon points="332,12 358,12 345,88"/>
+
+                        </g>
+
+                        <g fill="#68472e">
+
+                            <polygon points="242,12 268,12 255,88"/>
+                            <polygon points="302,12 328,12 315,88"/>
+                            <polygon points="362,12 388,12 375,88"/>
+
+                        </g>
+
+                        <!-- BOTTOM LEFT TRIANGLES -->
+                        <g fill="#68472e">
+
+                            <polygon points="18,198 44,198 31,122"/>
+                            <polygon points="78,198 104,198 91,122"/>
+                            <polygon points="138,198 164,198 151,122"/>
+
+                        </g>
+
+                        <g fill="#e7cba4">
+
+                            <polygon points="48,198 74,198 61,122"/>
+                            <polygon points="108,198 134,198 121,122"/>
+                            <polygon points="168,198 194,198 181,122"/>
+
+                        </g>
+
+                        <!-- BOTTOM RIGHT TRIANGLES -->
+                        <g fill="#68472e">
+
+                            <polygon points="212,198 238,198 225,122"/>
+                            <polygon points="272,198 298,198 285,122"/>
+                            <polygon points="332,198 358,198 345,122"/>
+
+                        </g>
+
+                        <g fill="#e7cba4">
+
+                            <polygon points="242,198 268,198 255,122"/>
+                            <polygon points="302,198 328,198 315,122"/>
+                            <polygon points="362,198 388,198 375,122"/>
+
+                        </g>
+
+                        <!-- CENTRE DIVIDER -->
+                        <rect x="194" y="0" width="18" height="210"
+                              fill="#604735"/>
+
+                        <!-- BLACK CHECKERS -->
+                        <g fill="#252525" stroke="#777" stroke-width="1">
+
+                            <circle cx="31" cy="25" r="11"/>
+                            <circle cx="31" cy="43" r="11"/>
+                            <circle cx="31" cy="61" r="11"/>
+                            <circle cx="31" cy="79" r="11"/>
+
+                            <circle cx="151" cy="25" r="11"/>
+                            <circle cx="151" cy="43" r="11"/>
+                            <circle cx="151" cy="61" r="11"/>
+
+                        </g>
+
+                        <!-- WHITE CHECKERS -->
+                        <g fill="#ededed" stroke="#999" stroke-width="1">
+
+                            <circle cx="255" cy="185" r="11"/>
+                            <circle cx="255" cy="167" r="11"/>
+                            <circle cx="255" cy="149" r="11"/>
+                            <circle cx="255" cy="131" r="11"/>
+
+                            <circle cx="375" cy="185" r="11"/>
+                            <circle cx="375" cy="167" r="11"/>
+                            <circle cx="375" cy="149" r="11"/>
+
+                        </g>
+
+                        <!-- DICE -->
+                        <g class="backgammon-dice">
+
+                            <rect x="115" y="94" width="23" height="23"
+                                  rx="4" fill="#f5f5f5"/>
+
+                            <circle cx="126.5" cy="105.5" r="3"
+                                    fill="#222"/>
+
+                            <rect x="145" y="94" width="23" height="23"
+                                  rx="4" fill="#f5f5f5"/>
+
+                            <circle cx="151" cy="100" r="2.5"
+                                    fill="#222"/>
+
+                            <circle cx="156.5" cy="105.5" r="2.5"
+                                    fill="#222"/>
+
+                            <circle cx="162" cy="111" r="2.5"
+                                    fill="#222"/>
+
+                        </g>
+
+                    </svg>
+
+                </div>
+
+                <div class="portfolio-content">
+
+                    <div class="portfolio-title-row">
+
+                        <h3>Backgammon AI</h3>
+
+                        <span class="portfolio-status completed">
+                        <span class="portfolio-status-dot"></span>
+                        Completed
+                    </span>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        MSc dissertation exploring intelligent decision-making
+                        under uncertainty using heuristic evaluation and
+                        stochastic search algorithms.
+                    </p>
+
+                    <div class="portfolio-technologies">
+
+                    <span>
+                        <i class="devicon-java-plain colored"></i>
+                        Java
+                    </span>
+
+                        <span>
+                        <i class="devicon-java-plain colored"></i>
+                        JavaFX
+                    </span>
+
+                        <span>Expectimax</span>
+                        <span>Heuristics</span>
+                        <span>Artificial Intelligence</span>
+
+                    </div>
+
+                    <div class="portfolio-actions">
+
+                        <button class="view-project-btn"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="backgammon-details"
+                                onclick="toggleProject('backgammon-details', this)">
+                            View Project →
+                        </button>
+
+                        <a class="source-code-link"
+                           href="https://github.com/JakeGlover777/Backgammon-Ai-player"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="devicon-github-original"></i>
+                            Source Code
+
+                        </a>
+
+                    </div>
+
+                    <div class="portfolio-details"
+                         id="backgammon-details"
+                         hidden>
+
+                        <h4>Project Overview</h4>
+
+                        <p>
+                            A Backgammon artificial intelligence system
+                            developed as part of my MSc Computer Science
+                            dissertation.
+                        </p>
+
+                        <h4>Research Question</h4>
+
+                        <p>
+                            How effective is a heuristic-based AI at
+                            decision-making under uncertainty in a
+                            stochastic board game?
+                        </p>
+
+                        <h4>Engineering Highlights</h4>
+
+                        <ul>
+                            <li>Random, heuristic and Expectimax AI agents.</li>
+                            <li>Legal move generation and game-state evaluation.</li>
+                            <li>Probability-based stochastic search.</li>
+                            <li>Node-budget search optimisation.</li>
+                            <li>Heuristic ablation experiments.</li>
+                            <li>Branching factor analysis.</li>
+                            <li>Experimental evaluation of AI performance.</li>
+                        </ul>
+
+                        <h4>Technical Challenge</h4>
+
+                        <p>
+                            Increasing Expectimax search depth introduced
+                            substantial computational complexity due to
+                            dice outcomes and legal move combinations.
+                            A node-budget mechanism was introduced to
+                            constrain search and enable deeper exploration.
+                        </p>
+
+                        <h4>Evaluation</h4>
+
+                        <p>
+                            Compared AI agents using win rates,
+                            computational cost, node counts and
+                            decision-making time.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- QUANTFORGE -->
+            <article class="portfolio-card">
+
+                <div class="portfolio-card-header">
+
+                <span class="portfolio-category">
+                    03 / FINANCIAL TECHNOLOGY
+                </span>
+
+                    <a href="https://github.com/JakeGlover777/QuantForge"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="QuantForge GitHub repository">
+
+                        <i class="devicon-github-original"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- CANDLESTICK GRAPHIC -->
+                <div class="portfolio-visual quant-preview">
+
+                    <svg viewBox="0 0 400 210"
+                         role="img"
+                         aria-label="Illustrative financial candlestick chart">
+
+                        <rect width="400" height="210"
+                              rx="10" fill="#181818"/>
+
+                        <!-- CHART GRID -->
+                        <g stroke="#303030" stroke-width="1">
+
+                            <line x1="15" y1="35" x2="385" y2="35"/>
+                            <line x1="15" y1="70" x2="385" y2="70"/>
+                            <line x1="15" y1="105" x2="385" y2="105"/>
+                            <line x1="15" y1="140" x2="385" y2="140"/>
+                            <line x1="15" y1="175" x2="385" y2="175"/>
+
+                        </g>
+
+                        <!-- RED CANDLES -->
+                        <g fill="#e35d5d" stroke="#e35d5d">
+
+                            <line x1="30" y1="115" x2="30" y2="166"/>
+                            <rect x="25" y="126" width="10" height="22"/>
+
+                            <line x1="94" y1="79" x2="94" y2="133"/>
+                            <rect x="89" y="93" width="10" height="25"/>
+
+                            <line x1="158" y1="65" x2="158" y2="118"/>
+                            <rect x="153" y="80" width="10" height="28"/>
+
+                            <line x1="222" y1="75" x2="222" y2="120"/>
+                            <rect x="217" y="84" width="10" height="20"/>
+
+                            <line x1="286" y1="30" x2="286" y2="88"/>
+                            <rect x="281" y="45" width="10" height="24"/>
+
+                            <line x1="350" y1="12" x2="350" y2="69"/>
+                            <rect x="345" y="26" width="10" height="29"/>
+
+                        </g>
+
+                        <!-- GREEN CANDLES -->
+                        <g fill="#38b981" stroke="#38b981">
+
+                            <line x1="51" y1="132" x2="51" y2="180"/>
+                            <rect x="46" y="143" width="10" height="23"/>
+
+                            <line x1="72" y1="88" x2="72" y2="147"/>
+                            <rect x="67" y="101" width="10" height="29"/>
+
+                            <line x1="115" y1="105" x2="115" y2="158"/>
+                            <rect x="110" y="118" width="10" height="25"/>
+
+                            <line x1="136" y1="63" x2="136" y2="115"/>
+                            <rect x="131" y="75" width="10" height="26"/>
+
+                            <line x1="179" y1="100" x2="179" y2="157"/>
+                            <rect x="174" y="114" width="10" height="28"/>
+
+                            <line x1="200" y1="55" x2="200" y2="111"/>
+                            <rect x="195" y="70" width="10" height="26"/>
+
+                            <line x1="243" y1="57" x2="243" y2="110"/>
+                            <rect x="238" y="72" width="10" height="25"/>
+
+                            <line x1="264" y1="42" x2="264" y2="95"/>
+                            <rect x="259" y="55" width="10" height="27"/>
+
+                            <line x1="307" y1="74" x2="307" y2="127"/>
+                            <rect x="302" y="85" width="10" height="27"/>
+
+                            <line x1="328" y1="39" x2="328" y2="92"/>
+                            <rect x="323" y="51" width="10" height="26"/>
+
+                            <line x1="371" y1="37" x2="371" y2="93"/>
+                            <rect x="366" y="48" width="10" height="28"/>
+
+                        </g>
+
+                        <!-- MOVING AVERAGE -->
+                        <path class="chart-line"
+                              d="M15 165
+                             Q55 158 90 135
+                             T155 115
+                             T220 108
+                             T285 80
+                             T340 40
+                             T385 55"
+                              fill="none"
+                              stroke="#ff7a18"
+                              stroke-width="2.5"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+                </div>
+
+                <div class="portfolio-content">
+
+                    <div class="portfolio-title-row">
+
+                        <h3>QuantForge</h3>
+
+                        <span class="portfolio-status">
+                        <span class="portfolio-status-dot"></span>
+                        In Development
+                    </span>
+
+                    </div>
+
+                    <p class="portfolio-description">
+                        A modern C++20 quantitative development project
+                        focused on financial market data processing,
+                        data integrity and trading analytics.
+                    </p>
+
+                    <div class="portfolio-technologies">
+
+                    <span>
+                        <i class="devicon-cplusplus-plain colored"></i>
+                        C++20
+                    </span>
+
+                        <span>
+                        <i class="devicon-cmake-plain colored"></i>
+                        CMake
+                    </span>
+
+                        <span>GoogleTest</span>
+                        <span>STL</span>
+                        <span>OHLCV</span>
+
+                    </div>
+
+                    <div class="portfolio-actions">
+
+                        <button class="view-project-btn"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="quant-details"
+                                onclick="toggleProject('quant-details', this)">
+                            View Project →
+                        </button>
+
+                        <a class="source-code-link"
+                           href="https://github.com/JakeGlover777/QuantForge"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="devicon-github-original"></i>
+                            Source Code
+
+                        </a>
+
+                    </div>
+
+                    <div class="portfolio-details"
+                         id="quant-details"
+                         hidden>
+
+                        <h4>Project Overview</h4>
+
+                        <p>
+                            A quantitative development project built
+                            using modern C++20, with an emphasis on
+                            robust financial data modelling and
+                            software engineering fundamentals.
+                        </p>
+
+                        <h4>Engineering Highlights</h4>
+
+                        <ul>
+                            <li>OHLCV financial market data representation.</li>
+                            <li>Price and volume validation.</li>
+                            <li>Exception handling for invalid market data.</li>
+                            <li>Object-oriented C++ development.</li>
+                            <li>CMake build configuration.</li>
+                            <li>GoogleTest automated unit testing.</li>
+                        </ul>
+
+                        <h4>Data Integrity</h4>
+
+                        <p>
+                            Market data validation ensures prices are
+                            positive and finite, volume is non-negative,
+                            and opening and closing prices remain within
+                            the recorded high and low range.
+                        </p>
+
+                        <h4>Future Development</h4>
+
+                        <p>
+                            Historical market data ingestion, technical
+                            indicators, strategy backtesting and
+                            performance analysis.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- MORE PROJECTS -->
+        <div class="portfolio-more">
+
+            <h3>Want to see more?</h3>
+
+            <p>
+                Explore my other projects and development activity on GitHub.
+            </p>
+
+            <a href="https://github.com/JakeGlover777"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn secondary">
+
+                <i class="devicon-github-original"></i>
+                View GitHub Profile ↗
+
+            </a>
 
         </div>
 
     </section>
+
 
     <!-- EXPERIENCE -->
     <section class="page" id="experience">

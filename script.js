@@ -153,3 +153,31 @@ themeToggle.addEventListener("click", () => {
     }
 
 });
+
+// ========================================
+// EXPAND AND COLLAPSE PROJECT DETAILS
+// ========================================
+
+function toggleProject(projectId, button) {
+
+    const projectDetails = document.getElementById(projectId);
+
+    if (!projectDetails || !button) {
+        return;
+    }
+
+    const isExpanded =
+        button.getAttribute("aria-expanded") === "true";
+
+    projectDetails.hidden = isExpanded;
+
+    button.setAttribute(
+        "aria-expanded",
+        String(!isExpanded)
+    );
+
+    button.textContent = isExpanded
+        ? "View Project →"
+        : "Close Project ↑";
+
+}
