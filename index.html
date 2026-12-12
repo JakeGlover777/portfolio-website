@@ -1,15 +1,21 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Jake Glover | Software Engineer</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 
 <body class="dark">
 
+<!-- NAVIGATION -->
 <nav id="navbar">
     <ul>
         <li><button onclick="showPage('home')">HOME</button></li>
@@ -67,7 +73,7 @@
 
             </div>
 
-            <!-- RIGHT COLUMN -->
+            <!-- JAVA DEVELOPER PROFILE -->
             <div class="developer-card">
 
                 <div class="editor-header">
@@ -78,47 +84,204 @@
                         <span class="green"></span>
                     </div>
 
-                    <span>developer.json</span>
+                    <div class="editor-filename">
+                        <i class="devicon-java-plain colored"
+                           aria-hidden="true"></i>
+                        <span>Developer.java</span>
+                    </div>
 
                 </div>
 
-                <pre class="developer-code"><code>{
-  "name": "Jake Glover",
-  "role": "Software Engineer",
-  "education": "MSc Computer Science",
-  "grade": "Distinction",
-  "languages": [
-    "Java",
-    "C++",
-    "Python"
-  ],
-  "interests": [
-    "Backend Development",
-    "Artificial Intelligence",
-    "Distributed Systems"
-  ],
-  "available": true
+                <pre class="developer-code"><code><span class="java-comment">// A little about me</span>
+<span class="java-keyword">public class</span> <span class="java-class">Developer</span> {
+
+    <span class="java-keyword">private final</span> String name = <span class="java-string">"Jake Glover"</span>;
+    <span class="java-keyword">private final</span> String role = <span class="java-string">"Software Engineer"</span>;
+    <span class="java-keyword">private final</span> String degree = <span class="java-string">"MSc Computer Science"</span>;
+    <span class="java-keyword">private final</span> String grade = <span class="java-string">"Distinction"</span>;
+
+    <span class="java-keyword">private final</span> String[] languages = {
+        <span class="java-string">"Java"</span>, <span class="java-string">"C++"</span>, <span class="java-string">"Python"</span>
+    };
+
+    <span class="java-keyword">private final</span> String[] interests = {
+        <span class="java-string">"Backend Development"</span>,
+        <span class="java-string">"Artificial Intelligence"</span>,
+        <span class="java-string">"Distributed Systems"</span>
+    };
+
+    <span class="java-keyword">public boolean</span> <span class="java-method">isAvailable</span>() {
+        <span class="java-keyword">return true</span>;
+    }
 }</code></pre>
 
             </div>
 
         </div>
 
-        <!-- SKILLS -->
+        <!-- TECHNICAL STACK -->
         <div class="skills-section">
 
-            <h3>Skills</h3>
+            <span class="section-label">MY TOOLKIT</span>
 
-            <div class="skills">
-                <div><img src="icons/python.svg" alt="">Python</div>
-                <div><img src="icons/java.svg" alt="">Java</div>
-                <div><img src="icons/cpp.svg" alt="">C++</div>
-                <div><img src="icons/sql.svg" alt="">SQL</div>
-                <div><img src="icons/html.svg" alt="">HTML</div>
-                <div><img src="icons/css.svg" alt="">CSS</div>
-                <div><img src="icons/js.svg" alt="">JavaScript</div>
-                <div><img src="icons/php.svg" alt="">PHP</div>
-                <div><img src="icons/git.svg" alt="">Git</div>
+            <h2 class="section-title">Technical Stack</h2>
+
+            <p class="section-description">
+                Technologies and tools I use to build, test
+                and deploy software.
+            </p>
+
+            <div class="skills-grid">
+
+                <!-- PROGRAMMING LANGUAGES -->
+                <div class="skill-card">
+
+                    <h3>Programming Languages</h3>
+
+                    <div class="skill-tags">
+
+                        <span>
+                            <i class="devicon-java-plain colored" aria-hidden="true"></i>
+                            Java
+                        </span>
+
+                        <span>
+                            <i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>
+                            C++
+                        </span>
+
+                        <span>
+                            <i class="devicon-python-plain colored" aria-hidden="true"></i>
+                            Python
+                        </span>
+
+                        <span>
+                            <i class="devicon-javascript-plain colored" aria-hidden="true"></i>
+                            JavaScript
+                        </span>
+
+                        <span>
+                            <i class="devicon-azuresqldatabase-plain colored" aria-hidden="true"></i>
+                            SQL
+                        </span>
+
+                        <span>
+                            <i class="devicon-php-plain colored" aria-hidden="true"></i>
+                            PHP
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- FRAMEWORKS AND BACKEND -->
+                <div class="skill-card">
+
+                    <h3>Frameworks &amp; Backend</h3>
+
+                    <div class="skill-tags">
+
+                        <span>
+                            <i class="devicon-spring-original colored" aria-hidden="true"></i>
+                            Spring Boot
+                        </span>
+
+                        <span>
+                            <i class="devicon-postman-plain colored" aria-hidden="true"></i>
+                            REST APIs
+                        </span>
+
+                        <span>
+                            <i class="devicon-java-plain colored" aria-hidden="true"></i>
+                            JavaFX
+                        </span>
+
+                        <span>
+                            <i class="devicon-hibernate-plain colored" aria-hidden="true"></i>
+                            Hibernate
+                        </span>
+
+                        <span>
+                            <i class="devicon-java-plain colored" aria-hidden="true"></i>
+                            JPA
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- DATABASES AND INFRASTRUCTURE -->
+                <div class="skill-card">
+
+                    <h3>Databases &amp; Infrastructure</h3>
+
+                    <div class="skill-tags">
+
+                        <span>
+                            <i class="devicon-postgresql-plain colored" aria-hidden="true"></i>
+                            PostgreSQL
+                        </span>
+
+                        <span>
+                            <i class="devicon-docker-plain colored" aria-hidden="true"></i>
+                            Docker
+                        </span>
+
+                        <span>
+                            <i class="devicon-docker-plain colored" aria-hidden="true"></i>
+                            Docker Compose
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- DEVELOPMENT AND TESTING -->
+                <div class="skill-card">
+
+                    <h3>Development &amp; Testing</h3>
+
+                    <div class="skill-tags">
+
+                        <span>
+                            <i class="devicon-git-plain colored" aria-hidden="true"></i>
+                            Git
+                        </span>
+
+                        <span>
+                            <i class="devicon-github-original" aria-hidden="true"></i>
+                            GitHub
+                        </span>
+
+                        <span>
+                            <i class="devicon-githubactions-plain colored" aria-hidden="true"></i>
+                            GitHub Actions
+                        </span>
+
+                        <span>
+                            <i class="devicon-maven-plain colored" aria-hidden="true"></i>
+                            Maven
+                        </span>
+
+                        <span>
+                            <i class="devicon-cmake-plain colored" aria-hidden="true"></i>
+                            CMake
+                        </span>
+
+                        <span>
+                            <i class="devicon-junit-plain colored" aria-hidden="true"></i>
+                            JUnit
+                        </span>
+
+                        <span>
+                            <i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>
+                            GoogleTest
+                        </span>
+
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
@@ -251,7 +414,8 @@
         <div class="socials">
 
             <a href="https://github.com/JakeGlover777"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank"
+               rel="noopener noreferrer">
                 <img src="icons/github.svg" alt="GitHub">
             </a>
 
@@ -291,7 +455,7 @@
 
         <div class="status-box">
 
-            <label>Theme</label>
+            <label for="themeToggle">Theme</label>
 
             <select id="themeToggle">
                 <option value="dark">Dark</option>
