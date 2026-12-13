@@ -3347,3 +3347,311 @@ body.light #contact #contactFormStatus.error {
     }
 
 }
+
+
+/* ========================================
+   USES PAGE
+======================================== */
+
+#uses {
+    --uses-card-bg: #191919;
+    --uses-border: #303030;
+    --uses-text: #f2f2f2;
+    --uses-muted: #a0a0a0;
+    --uses-accent: #ff7a18;
+    --uses-icon-bg: rgba(255, 122, 24, 0.08);
+}
+
+body.light #uses {
+    --uses-card-bg: #ffffff;
+    --uses-border: #dedede;
+    --uses-text: #202020;
+    --uses-muted: #666666;
+    --uses-accent: #b95000;
+    --uses-icon-bg: rgba(255, 122, 24, 0.09);
+}
+
+#uses .uses-header {
+    margin-bottom: 55px;
+}
+
+#uses .uses-updated {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 12px;
+    color: var(--uses-muted);
+    letter-spacing: 0.5px;
+}
+
+#uses .uses-section {
+    margin-bottom: 60px;
+}
+
+#uses .uses-section-title {
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--uses-text);
+    margin-bottom: 10px;
+}
+
+#uses .uses-section-description {
+    color: var(--uses-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+#uses .uses-computer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+#uses .uses-computer-card {
+    background: var(--uses-card-bg);
+    border: 1px solid var(--uses-border);
+    border-radius: 16px;
+    padding: 30px;
+    min-width: 0;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#uses .uses-computer-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--uses-accent);
+    box-shadow: 0 8px 30px rgba(255, 122, 24, 0.06);
+}
+
+#uses .uses-computer-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 13px;
+    background: var(--uses-icon-bg);
+    font-size: 38px;
+    color: var(--uses-text);
+    margin-bottom: 22px;
+}
+
+#uses .uses-computer-card h3 {
+    font-size: 24px;
+    color: var(--uses-text);
+    margin: 10px 0;
+}
+
+#uses .uses-computer-card p {
+    color: var(--uses-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+#uses .uses-specifications {
+    border-top: 1px solid var(--uses-border);
+}
+
+#uses .uses-spec-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--uses-border);
+    font-size: 13px;
+}
+
+#uses .uses-spec-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#uses .uses-spec-row span {
+    color: var(--uses-muted);
+}
+
+#uses .uses-spec-row strong {
+    color: var(--uses-text);
+    font-weight: 500;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+#uses .uses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+#uses .uses-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--uses-card-bg);
+    border: 1px solid var(--uses-border);
+    border-radius: 14px;
+    padding: 24px;
+    min-height: 205px;
+    min-width: 0;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#uses .uses-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--uses-accent);
+    box-shadow: 0 8px 25px rgba(255, 122, 24, 0.07);
+}
+
+#uses .uses-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: var(--uses-icon-bg);
+    border-radius: 11px;
+    color: var(--uses-accent);
+    font-size: 30px;
+    margin-bottom: 20px;
+    transition: transform 0.25s ease;
+}
+
+#uses .uses-card:hover .uses-icon {
+    transform: scale(1.08);
+}
+
+#uses .uses-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+#uses .uses-icon .devicon-apple-original,
+#uses .uses-icon .devicon-github-original {
+    color: var(--uses-text);
+}
+
+#uses .uses-category {
+    color: var(--uses-accent);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+}
+
+#uses .uses-card h4 {
+    color: var(--uses-text);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 9px 0;
+}
+
+#uses .uses-card p {
+    color: var(--uses-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+#uses .uses-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+#uses .uses-tags span {
+    background: var(--uses-icon-bg);
+    border: 1px solid var(--uses-border);
+    color: var(--uses-accent);
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+#uses .uses-footer {
+    background: var(--uses-card-bg);
+    border: 1px solid var(--uses-border);
+    border-radius: 16px;
+    padding: 40px;
+    margin-bottom: 35px;
+}
+
+#uses .uses-footer h3 {
+    font-size: 28px;
+    color: var(--uses-text);
+    margin: 15px 0;
+}
+
+#uses .uses-footer p {
+    max-width: 650px;
+    color: var(--uses-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 1000px) {
+    #uses .uses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #uses .uses-computer-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 650px) {
+    #uses .uses-computer-grid,
+    #uses .uses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #uses .uses-header {
+        margin-bottom: 35px;
+    }
+
+    #uses .uses-section {
+        margin-bottom: 40px;
+    }
+
+    #uses .uses-card {
+        min-height: auto;
+        padding: 22px;
+    }
+
+    #uses .uses-computer-card {
+        padding: 22px;
+    }
+
+    #uses .uses-footer {
+        padding: 25px;
+    }
+
+    #uses .uses-footer h3 {
+        font-size: 23px;
+    }
+
+    #uses .uses-spec-row {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #uses .uses-card,
+    #uses .uses-computer-card,
+    #uses .uses-icon {
+        transition: none;
+    }
+
+    #uses .uses-card:hover,
+    #uses .uses-computer-card:hover,
+    #uses .uses-card:hover .uses-icon {
+        transform: none;
+    }
+}
