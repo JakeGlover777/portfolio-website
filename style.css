@@ -2806,3 +2806,544 @@ body.light .about-future {
     }
 
 }
+
+
+/* ========================================
+   CONTACT PAGE
+======================================== */
+
+#contact {
+    --contact-bg: #111111;
+    --contact-input: #0c0c0c;
+    --contact-border: #292929;
+    --contact-muted: #aaaaaa;
+    --contact-accent: #ff7a18;
+
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+#contact .contact-header {
+    padding-top: 25px;
+    margin-bottom: 45px;
+}
+
+#contact .contact-header .section-title {
+    font-size: 48px;
+    margin-bottom: 14px;
+}
+
+#contact .contact-header .section-description {
+    max-width: 750px;
+}
+
+/* ========================================
+   CONTACT LAYOUT
+======================================== */
+
+#contact .contact-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+#contact .contact-information {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+
+/* ========================================
+   AVAILABILITY CARD
+======================================== */
+
+#contact .contact-availability {
+    background: linear-gradient(
+            135deg,
+            #1c140e,
+            #111111 75%
+    );
+    border: 1px solid #49301d;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 4px;
+}
+
+#contact .contact-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #22c55e;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    margin-bottom: 20px;
+}
+
+#contact .contact-status-dot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #22c55e80;
+    animation: contactPulse 2.5s infinite;
+}
+
+@keyframes contactPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 #22c55e40;
+    }
+
+    50% {
+        box-shadow: 0 0 0 6px #22c55e00;
+    }
+}
+
+#contact .contact-availability h3 {
+    font-size: 28px;
+    line-height: 1.35;
+    letter-spacing: -0.7px;
+    margin-bottom: 16px;
+}
+
+#contact .contact-availability p {
+    font-size: 14px;
+    color: var(--contact-muted);
+    line-height: 1.8;
+}
+
+/* ========================================
+   CONTACT METHOD CARDS
+======================================== */
+
+#contact .contact-method {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--contact-bg);
+    border: 1px solid var(--contact-border);
+    border-radius: 12px;
+    padding: 20px;
+    text-decoration: none;
+    color: inherit;
+    min-width: 0;
+    transition: transform 0.25s ease,
+    border-color 0.25s ease;
+}
+
+#contact a.contact-method:hover {
+    transform: translateX(4px);
+    border-color: #ff7a18;
+}
+
+#contact .contact-method-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #ff7a1810;
+    border: 1px solid #ff7a1825;
+    border-radius: 10px;
+    color: var(--contact-accent);
+    font-size: 25px;
+}
+
+#contact .contact-method-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+#contact .contact-method-text {
+    flex: 1;
+    min-width: 0;
+}
+
+#contact .contact-method-text h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+#contact .contact-method-text p {
+    color: var(--contact-muted);
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+#contact .contact-arrow {
+    font-size: 20px;
+    color: #777;
+    transition: color 0.25s ease,
+    transform 0.25s ease;
+}
+
+#contact .contact-method:hover .contact-arrow {
+    color: #ff7a18;
+    transform: translate(2px, -2px);
+}
+
+/* ========================================
+   CONTACT FORM
+======================================== */
+
+#contact .contact-form-card {
+    min-width: 0;
+    background: var(--contact-bg);
+    border: 1px solid var(--contact-border);
+    border-radius: 16px;
+    padding: 35px;
+}
+
+#contact .contact-form-card h3 {
+    font-size: 25px;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+#contact .contact-form-description {
+    color: var(--contact-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+#contact #portfolioContactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#contact .contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+#contact .contact-field label {
+    color: var(--contact-muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+#contact .contact-field input,
+#contact .contact-field select,
+#contact .contact-field textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background: var(--contact-input);
+    border: 1px solid var(--contact-border);
+    border-radius: 8px;
+    color: inherit;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 14px 16px;
+    outline: none;
+    transition: border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#contact .contact-field input,
+#contact .contact-field select {
+    min-height: 48px;
+}
+
+#contact .contact-field select {
+    cursor: pointer;
+    color-scheme: dark;
+}
+
+#contact .contact-field select option {
+    background: var(--contact-bg);
+}
+
+#contact .contact-field textarea {
+    min-height: 150px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+#contact .contact-field input::placeholder,
+#contact .contact-field textarea::placeholder {
+    color: #777;
+}
+
+#contact .contact-field input:focus,
+#contact .contact-field select:focus,
+#contact .contact-field textarea:focus {
+    border-color: #ff7a18;
+    box-shadow: 0 0 0 3px #ff7a1810;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+#contact .contact-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 50px;
+    background: #ff7a18;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+#contact .contact-submit:hover {
+    background: #ff923f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px #ff7a1825;
+}
+
+#contact .contact-submit svg {
+    width: 17px;
+    height: 17px;
+    transition: transform 0.25s ease;
+}
+
+#contact .contact-submit:hover svg {
+    transform: translate(3px, -3px);
+}
+
+#contact .contact-submit:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    transform: none;
+}
+
+#contact #contactFormStatus {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#contact #contactFormStatus:empty {
+    display: none;
+}
+
+#contact #contactFormStatus.success {
+    color: #22c55e;
+}
+
+#contact #contactFormStatus.error {
+    color: #ef4444;
+}
+
+/* ========================================
+   CV DOWNLOAD CARD
+======================================== */
+
+#contact .contact-cv {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(
+            120deg,
+            #1c140e,
+            #111111 65%
+    );
+    border: 1px solid #49301d;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 30px;
+}
+
+#contact .contact-cv-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 80px;
+    flex-shrink: 0;
+    background: #ff7a1810;
+    border: 1px solid #ff7a1830;
+    border-radius: 12px;
+    color: var(--contact-accent);
+}
+
+#contact .contact-cv-icon svg {
+    width: 35px;
+    height: 35px;
+}
+
+#contact .contact-cv-content {
+    flex: 1;
+}
+
+#contact .contact-cv-content h3 {
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#contact .contact-cv-content p {
+    color: var(--contact-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#contact .contact-cv-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-shrink: 0;
+    background: #ff7a18;
+    border-radius: 8px;
+    padding: 15px 22px;
+    color: #111;
+    font-size: 13px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: transform 0.25s ease,
+    background 0.25s ease;
+}
+
+#contact .contact-cv-button:hover {
+    transform: translateY(-3px);
+    background: #ff923f;
+}
+
+#contact .contact-cv-button svg {
+    width: 18px;
+    height: 18px;
+}
+
+#contact a:focus-visible,
+#contact button:focus-visible {
+    outline: 2px solid var(--contact-accent);
+    outline-offset: 4px;
+}
+
+/* ========================================
+   CONTACT LIGHT MODE
+======================================== */
+
+body.light #contact {
+    --contact-bg: #ffffff;
+    --contact-input: #f8f8f8;
+    --contact-border: #dddddd;
+    --contact-muted: #666666;
+    --contact-accent: #b45309;
+}
+
+body.light #contact .contact-availability,
+body.light #contact .contact-cv {
+    background: linear-gradient(
+            120deg,
+            #fff3e5,
+            #ffffff 70%
+    );
+    border-color: #fed7aa;
+}
+
+body.light #contact .contact-field select {
+    color-scheme: light;
+}
+
+body.light #contact .contact-status,
+body.light #contact #contactFormStatus.success {
+    color: #15803d;
+}
+
+body.light #contact #contactFormStatus.error {
+    color: #b91c1c;
+}
+
+/* ========================================
+   RESPONSIVE CONTACT PAGE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    #contact .contact-layout {
+        gap: 20px;
+    }
+
+    #contact .contact-form-card {
+        padding: 25px;
+    }
+
+    #contact .contact-availability {
+        padding: 24px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    #contact .contact-header .section-title {
+        font-size: 36px;
+    }
+
+    #contact .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #contact .contact-form-card {
+        padding: 22px;
+    }
+
+    #contact .contact-availability h3 {
+        font-size: 25px;
+    }
+
+    #contact .contact-method {
+        padding: 16px;
+    }
+
+    #contact .contact-cv {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    #contact .contact-cv-content {
+        flex-basis: calc(100% - 100px);
+    }
+
+    #contact .contact-cv-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #contact .contact-status-dot {
+        animation: none;
+    }
+
+    #contact .contact-method,
+    #contact .contact-arrow,
+    #contact .contact-submit,
+    #contact .contact-submit svg,
+    #contact .contact-cv-button {
+        transition: none;
+    }
+
+}

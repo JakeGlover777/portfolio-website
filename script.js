@@ -181,3 +181,83 @@ function toggleProject(projectId, button) {
         : "Close Project ↑";
 
 }
+
+
+// ========================================
+// CONTACT FORM
+// ========================================
+
+const portfolioContactForm =
+    document.getElementById("portfolioContactForm");
+
+if (portfolioContactForm) {
+
+    portfolioContactForm.addEventListener("submit", async (event) => {
+
+        event.preventDefault();
+
+        const status =
+            document.getElementById("contactFormStatus");
+
+        const submitButton =
+            portfolioContactForm.querySelector(".contact-submit");
+
+        const buttonText =
+            submitButton.querySelector("span");
+
+        status.className = "";
+        status.textContent = "";
+
+        if (portfolioContactForm.action.includes("YOUR_FORM_ID")) {
+
+            status.className = "error";
+            status.textContent =
+                "The contact form has not been configured yet.";
+
+            return;
+        }
+
+        submitButton.disabled = true;
+        buttonText.textContent = "Sending...";
+
+        try {
+
+            const response = await fetch(
+                portfolioContactForm.action,
+                {
+                    method: "POST",
+                    body: new FormData(portfolioContactForm),
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error("Message submission failed.");
+            }
+
+            status.className = "success";
+
+            status.textContent =
+                "Message sent successfully. Thank you for getting in touch!";
+
+            portfolioContactForm.reset();
+
+        } catch (error) {
+
+            status.className = "error";
+
+            status.textContent =
+                "Unable to send your message. Please try again or contact me directly by email.";
+
+        } finally {
+
+            submitButton.disabled = false;
+            buttonText.textContent = "Send Message";
+
+        }
+
+    });
+
+}

@@ -58,7 +58,9 @@
                 <div class="resume-box">
                     <div class="resume-actions">
 
-                        <a class="btn primary" href="resume.pdf" download>
+                        <a class="btn primary"
+                           href="./assets/Jake-Glover-CV.pdf"
+                           download="Jake-Glover-CV.pdf">
                             Download Resume
                         </a>
 
@@ -1997,64 +1999,236 @@
     </section>
 
 
+
     <!-- CONTACT -->
     <section class="page" id="contact">
 
-        <h2>Contact</h2>
+        <div class="contact-header">
 
-        <div class="contact-card">
+            <span class="section-label">LET'S CONNECT</span>
 
-            <div class="contact-left">
-                <h1>Let's make<br>something great.</h1>
+            <h2 class="section-title">
+                Get In Touch<span class="accent">.</span>
+            </h2>
+
+            <p class="section-description">
+                Have an opportunity, a project in mind or just
+                want to connect? I'd love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="contact-layout">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-information">
+
+                <div class="contact-availability">
+
+                    <div class="contact-status">
+                        <span class="contact-status-dot"></span>
+                        AVAILABLE FOR WORK
+                    </div>
+
+                    <h3>
+                        Let's build something great<span class="accent">.</span>
+                    </h3>
+
+                    <p>
+                        Currently open to graduate and junior software
+                        engineering opportunities, particularly in backend
+                        engineering, Java and C++ development.
+                    </p>
+
+                </div>
+
+                <!-- EMAIL -->
+                <a class="contact-method"
+                   href="mailto:jakeglover777@gmail.com">
+
+                    <div class="contact-method-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7"
+                             aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 6 9-6"/>
+                        </svg>
+                    </div>
+
+                    <div class="contact-method-text">
+                        <h4>Email</h4>
+                        <p>Contact me directly</p>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+                <!-- LINKEDIN -->
+                <a class="contact-method"
+                   href="https://www.linkedin.com/in/jake-glover777/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="contact-method-icon">
+                        <i class="devicon-linkedin-plain"></i>
+                    </div>
+
+                    <div class="contact-method-text">
+                        <h4>LinkedIn</h4>
+                        <p>Connect with me professionally</p>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+                <!-- GITHUB -->
+                <a class="contact-method"
+                   href="https://github.com/JakeGlover777"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="contact-method-icon">
+                        <i class="devicon-github-original"></i>
+                    </div>
+
+                    <div class="contact-method-text">
+                        <h4>GitHub</h4>
+                        <p>JakeGlover777</p>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+                <!-- LOCATION -->
+                <div class="contact-method contact-location">
+
+                    <div class="contact-method-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.7"
+                             aria-hidden="true">
+                            <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                    </div>
+
+                    <div class="contact-method-text">
+                        <h4>Location</h4>
+                        <p>Cornwall, United Kingdom</p>
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="contact-right">
+            <!-- CONTACT FORM -->
+            <div class="contact-form-card">
 
-                <h3>Contact me</h3>
+                <h3>Send me a message</h3>
 
-                <p>Fill out the form below and I will get back to you.</p>
+                <p class="contact-form-description">
+                    Fill out the form below and I'll get back to you.
+                </p>
 
-                <form class="contact-form"
-                      action="mailto:you@email.com"
-                      method="POST"
-                      enctype="text/plain">
+                <form id="portfolioContactForm"
+                      action="https://formspree.io/f/xnpvdvpa"
+                      method="POST">
 
-                    <div class="form-row">
+                    <div class="contact-field">
 
-                        <label>
-                            First name
-                            <input type="text" name="firstname" required>
-                        </label>
+                        <label for="contactName">FULL NAME</label>
 
-                        <label>
-                            Last name
-                            <input type="text" name="lastname" required>
-                        </label>
-
-                    </div>
-
-                    <div class="form-row">
-
-                        <label>
-                            Email
-                            <input type="email" name="email" required>
-                        </label>
-
-                        <label>
-                            Phone
-                            <input type="tel" name="phone">
-                        </label>
+                        <input type="text"
+                               id="contactName"
+                               name="name"
+                               placeholder="Your name"
+                               autocomplete="name"
+                               required>
 
                     </div>
 
-                    <label>
-                        Message
-                        <textarea name="message" required></textarea>
-                    </label>
+                    <div class="contact-field">
 
-                    <button type="submit" class="submit-btn">
-                        Submit
+                        <label for="contactEmail">EMAIL ADDRESS</label>
+
+                        <input type="email"
+                               id="contactEmail"
+                               name="email"
+                               placeholder="you@example.com"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="contactSubject">SUBJECT</label>
+
+                        <select id="contactSubject"
+                                name="subject"
+                                required>
+
+                            <option value="" disabled selected>
+                                Select a subject
+                            </option>
+
+                            <option value="Job Opportunity">
+                                Job Opportunity
+                            </option>
+
+                            <option value="Project Collaboration">
+                                Project Collaboration
+                            </option>
+
+                            <option value="Networking">
+                                Networking
+                            </option>
+
+                            <option value="General Enquiry">
+                                General Enquiry
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="contactMessage">MESSAGE</label>
+
+                        <textarea id="contactMessage"
+                                  name="message"
+                                  rows="6"
+                                  placeholder="Tell me a little about your opportunity..."
+                                  required></textarea>
+
+                    </div>
+
+                    <button class="contact-submit"
+                            type="submit">
+
+                        <span>Send Message</span>
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             aria-hidden="true">
+                            <path d="m22 2-7 20-4-9-9-4 20-7Z"/>
+                            <path d="M22 2 11 13"/>
+                        </svg>
+
                     </button>
+
+                    <p id="contactFormStatus"
+                       role="status"
+                       aria-live="polite"></p>
 
                 </form>
 
@@ -2062,7 +2236,58 @@
 
         </div>
 
+        <!-- DOWNLOAD CV -->
+        <div class="contact-cv">
+
+            <div class="contact-cv-icon">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     aria-hidden="true">
+
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+                    <path d="M14 2v6h6M8 13h8M8 17h8"/>
+
+                </svg>
+
+            </div>
+
+            <div class="contact-cv-content">
+
+                <span class="section-label">CURRICULUM VITAE</span>
+
+                <h3>Download my CV<span class="accent">.</span></h3>
+
+                <p>
+                    My technical skills, academic qualifications
+                    and experience in one document.
+                </p>
+
+            </div>
+
+            <a class="contact-cv-button"
+               href="./assets/Jake-Glover-CV.pdf"
+               download="Jake-Glover-CV.pdf">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <path d="M12 3v12m-5-5 5 5 5-5"/>
+                    <path d="M4 16v5h16v-5"/>
+                </svg>
+
+                Download CV
+
+            </a>
+
+        </div>
+
     </section>
+
 
 </main>
 
