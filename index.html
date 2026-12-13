@@ -121,6 +121,517 @@
 
         </div>
 
+
+        <!-- HOMEPAGE FEATURED PROJECTS -->
+        <div class="home-projects-section">
+
+            <span class="section-label">SELECTED WORK</span>
+
+            <div class="home-projects-heading">
+
+                <h2 class="section-title">
+                    Featured Projects<span class="accent">.</span>
+                </h2>
+
+                <button class="home-projects-view-all"
+                        type="button"
+                        onclick="showPage('projects')">
+                    View All Projects →
+                </button>
+
+            </div>
+
+            <p class="section-description">
+                A selection of my software engineering projects across
+                backend development, artificial intelligence and financial technology.
+            </p>
+
+            <div class="home-projects-grid">
+
+                <!-- TRAFFIC SIMULATION ENGINE -->
+                <article class="home-project-card">
+
+                    <div class="home-project-visual">
+
+                        <svg viewBox="0 0 400 210"
+                             role="img"
+                             aria-label="Animated traffic simulation illustration">
+
+                            <rect width="400" height="210" fill="#181818"/>
+
+                            <!-- Roads -->
+                            <g fill="#292929">
+                                <rect x="0" y="15" width="400" height="52" rx="4"/>
+                                <rect x="0" y="79" width="400" height="52" rx="4"/>
+                                <rect x="0" y="143" width="400" height="52" rx="4"/>
+                            </g>
+
+                            <!-- Road markings -->
+                            <g stroke="#777"
+                               stroke-width="2"
+                               stroke-dasharray="14 12">
+
+                                <path d="M0 73H400"/>
+                                <path d="M0 137H400"/>
+
+                            </g>
+
+                            <!-- First lane -->
+                            <g class="traffic-car lane-one">
+
+                                <rect x="20" y="28" width="48" height="26"
+                                      rx="6" fill="#ff7a18"/>
+                                <rect x="30" y="32" width="10" height="18"
+                                      rx="2" fill="#8c440e"/>
+
+                                <rect x="180" y="28" width="72" height="26"
+                                      rx="6" fill="#537b9f"/>
+                                <rect x="190" y="32" width="12" height="18"
+                                      rx="2" fill="#294459"/>
+
+                            </g>
+
+                            <!-- Second lane -->
+                            <g class="traffic-car lane-two">
+
+                                <rect x="95" y="92" width="50" height="26"
+                                      rx="6" fill="#6eaa80"/>
+                                <rect x="105" y="96" width="10" height="18"
+                                      rx="2" fill="#345b40"/>
+
+                                <rect x="285" y="92" width="55" height="26"
+                                      rx="6" fill="#b5b5b5"/>
+                                <rect x="295" y="96" width="10" height="18"
+                                      rx="2" fill="#555"/>
+
+                            </g>
+
+                            <!-- Third lane -->
+                            <g class="traffic-car lane-three">
+
+                                <rect x="35" y="156" width="68" height="26"
+                                      rx="6" fill="#537b9f"/>
+                                <rect x="45" y="160" width="12" height="18"
+                                      rx="2" fill="#294459"/>
+
+                                <rect x="215" y="156" width="50" height="26"
+                                      rx="6" fill="#ff7a18"/>
+                                <rect x="225" y="160" width="10" height="18"
+                                      rx="2" fill="#8c440e"/>
+
+                            </g>
+
+                        </svg>
+
+                        <span class="home-project-status">
+                    <span class="home-project-status-dot"></span>
+                    In Development
+                </span>
+
+                    </div>
+
+                    <div class="home-project-content">
+
+                <span class="home-project-category">
+                    FLAGSHIP PROJECT
+                </span>
+
+                        <h3>Traffic Simulation Engine</h3>
+
+                        <p>
+                            A modular traffic simulation platform featuring
+                            real-time vehicle behaviour, REST APIs,
+                            database persistence and automated testing.
+                        </p>
+
+                        <div class="home-project-technologies">
+
+                    <span>
+                        <i class="devicon-java-plain colored"></i>
+                        Java
+                    </span>
+
+                            <span>
+                        <i class="devicon-spring-original colored"></i>
+                        Spring Boot
+                    </span>
+
+                            <span>
+                        <i class="devicon-postgresql-plain colored"></i>
+                        PostgreSQL
+                    </span>
+
+                            <span>
+                        <i class="devicon-docker-plain colored"></i>
+                        Docker
+                    </span>
+
+                        </div>
+
+                        <div class="home-project-actions">
+
+                            <button type="button"
+                                    class="home-project-link"
+                                    onclick="showPage('projects')">
+                                View Project →
+                            </button>
+
+                            <a href="https://github.com/JakeGlover777/Traffic-Simulation-Engine"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="home-project-github"
+                               aria-label="Traffic Simulation Engine source code">
+
+                                <i class="devicon-github-original"></i>
+                                Source
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- BACKGAMMON AI -->
+                <article class="home-project-card">
+
+                    <div class="home-project-visual">
+
+                        <svg viewBox="0 0 400 210"
+                             role="img"
+                             aria-label="Backgammon board illustration">
+
+                            <rect width="400" height="210"
+                                  fill="#604735"/>
+
+                            <rect x="12" y="12" width="376" height="186"
+                                  rx="3" fill="#aa8c69"/>
+
+                            <!-- Light triangles -->
+                            <g fill="#e7cba4">
+
+                                <path d="M18 12H44L31 88Z"/>
+                                <path d="M78 12H104L91 88Z"/>
+                                <path d="M138 12H164L151 88Z"/>
+
+                                <path d="M212 12H238L225 88Z"/>
+                                <path d="M272 12H298L285 88Z"/>
+                                <path d="M332 12H358L345 88Z"/>
+
+                                <path d="M48 198H74L61 122Z"/>
+                                <path d="M108 198H134L121 122Z"/>
+                                <path d="M168 198H194L181 122Z"/>
+
+                                <path d="M242 198H268L255 122Z"/>
+                                <path d="M302 198H328L315 122Z"/>
+                                <path d="M362 198H388L375 122Z"/>
+
+                            </g>
+
+                            <!-- Dark triangles -->
+                            <g fill="#68472e">
+
+                                <path d="M48 12H74L61 88Z"/>
+                                <path d="M108 12H134L121 88Z"/>
+                                <path d="M168 12H194L181 88Z"/>
+
+                                <path d="M242 12H268L255 88Z"/>
+                                <path d="M302 12H328L315 88Z"/>
+                                <path d="M362 12H388L375 88Z"/>
+
+                                <path d="M18 198H44L31 122Z"/>
+                                <path d="M78 198H104L91 122Z"/>
+                                <path d="M138 198H164L151 122Z"/>
+
+                                <path d="M212 198H238L225 122Z"/>
+                                <path d="M272 198H298L285 122Z"/>
+                                <path d="M332 198H358L345 122Z"/>
+
+                            </g>
+
+                            <!-- Centre divider -->
+                            <rect x="194" y="0" width="18" height="210"
+                                  fill="#604735"/>
+
+                            <!-- Black checkers -->
+                            <g fill="#252525" stroke="#777">
+
+                                <circle cx="31" cy="25" r="11"/>
+                                <circle cx="31" cy="43" r="11"/>
+                                <circle cx="31" cy="61" r="11"/>
+                                <circle cx="31" cy="79" r="11"/>
+
+                                <circle cx="151" cy="25" r="11"/>
+                                <circle cx="151" cy="43" r="11"/>
+                                <circle cx="151" cy="61" r="11"/>
+
+                            </g>
+
+                            <!-- White checkers -->
+                            <g fill="#ededed" stroke="#999">
+
+                                <circle cx="255" cy="185" r="11"/>
+                                <circle cx="255" cy="167" r="11"/>
+                                <circle cx="255" cy="149" r="11"/>
+                                <circle cx="255" cy="131" r="11"/>
+
+                                <circle cx="375" cy="185" r="11"/>
+                                <circle cx="375" cy="167" r="11"/>
+                                <circle cx="375" cy="149" r="11"/>
+
+                            </g>
+
+                            <!-- Dice -->
+                            <g class="backgammon-dice">
+
+                                <rect x="115" y="94" width="23" height="23"
+                                      rx="4" fill="#f5f5f5"/>
+
+                                <circle cx="126.5" cy="105.5" r="3"
+                                        fill="#222"/>
+
+                                <rect x="145" y="94" width="23" height="23"
+                                      rx="4" fill="#f5f5f5"/>
+
+                                <circle cx="151" cy="100" r="2.5" fill="#222"/>
+                                <circle cx="156.5" cy="105.5" r="2.5" fill="#222"/>
+                                <circle cx="162" cy="111" r="2.5" fill="#222"/>
+
+                            </g>
+
+                        </svg>
+
+                        <span class="home-project-status completed">
+                    <span class="home-project-status-dot"></span>
+                    Completed
+                </span>
+
+                    </div>
+
+                    <div class="home-project-content">
+
+                <span class="home-project-category">
+                    MSC DISSERTATION
+                </span>
+
+                        <h3>Backgammon AI</h3>
+
+                        <p>
+                            An artificial intelligence system exploring
+                            decision-making under uncertainty using
+                            heuristic evaluation and stochastic search.
+                        </p>
+
+                        <div class="home-project-technologies">
+
+                    <span>
+                        <i class="devicon-java-plain colored"></i>
+                        Java
+                    </span>
+
+                            <span>JavaFX</span>
+                            <span>Expectimax</span>
+                            <span>Artificial Intelligence</span>
+
+                        </div>
+
+                        <div class="home-project-actions">
+
+                            <button type="button"
+                                    class="home-project-link"
+                                    onclick="showPage('projects')">
+                                View Project →
+                            </button>
+
+                            <a href="https://github.com/JakeGlover777/Backgammon-Ai-player"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="home-project-github"
+                               aria-label="Backgammon AI source code">
+
+                                <i class="devicon-github-original"></i>
+                                Source
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- QUANTFORGE -->
+                <article class="home-project-card">
+
+                    <div class="home-project-visual">
+
+                        <svg viewBox="0 0 400 210"
+                             role="img"
+                             aria-label="Illustrative financial candlestick chart">
+
+                            <rect width="400" height="210"
+                                  fill="#181818"/>
+
+                            <!-- Chart grid -->
+                            <g stroke="#303030" stroke-width="1">
+
+                                <path d="M15 35H385"/>
+                                <path d="M15 70H385"/>
+                                <path d="M15 105H385"/>
+                                <path d="M15 140H385"/>
+                                <path d="M15 175H385"/>
+
+                                <path d="M80 15V195"/>
+                                <path d="M160 15V195"/>
+                                <path d="M240 15V195"/>
+                                <path d="M320 15V195"/>
+
+                            </g>
+
+                            <!-- Red candles -->
+                            <g fill="#e35d5d" stroke="#e35d5d">
+
+                                <path d="M30 115V166"/>
+                                <rect x="25" y="126" width="10" height="22"/>
+
+                                <path d="M94 79V133"/>
+                                <rect x="89" y="93" width="10" height="25"/>
+
+                                <path d="M158 65V118"/>
+                                <rect x="153" y="80" width="10" height="28"/>
+
+                                <path d="M222 75V120"/>
+                                <rect x="217" y="84" width="10" height="20"/>
+
+                                <path d="M286 30V88"/>
+                                <rect x="281" y="45" width="10" height="24"/>
+
+                                <path d="M350 12V69"/>
+                                <rect x="345" y="26" width="10" height="29"/>
+
+                            </g>
+
+                            <!-- Green candles -->
+                            <g fill="#38b981" stroke="#38b981">
+
+                                <path d="M51 132V180"/>
+                                <rect x="46" y="143" width="10" height="23"/>
+
+                                <path d="M72 88V147"/>
+                                <rect x="67" y="101" width="10" height="29"/>
+
+                                <path d="M115 105V158"/>
+                                <rect x="110" y="118" width="10" height="25"/>
+
+                                <path d="M136 63V115"/>
+                                <rect x="131" y="75" width="10" height="25"/>
+
+                                <path d="M180 45V100"/>
+                                <rect x="175" y="58" width="10" height="27"/>
+
+                                <path d="M201 55V105"/>
+                                <rect x="196" y="68" width="10" height="22"/>
+
+                                <path d="M243 43V97"/>
+                                <rect x="238" y="56" width="10" height="27"/>
+
+                                <path d="M265 25V78"/>
+                                <rect x="260" y="38" width="10" height="26"/>
+
+                                <path d="M307 22V73"/>
+                                <rect x="302" y="35" width="10" height="24"/>
+
+                                <path d="M329 10V61"/>
+                                <rect x="324" y="23" width="10" height="24"/>
+
+                                <path d="M371 8V53"/>
+                                <rect x="366" y="18" width="10" height="22"/>
+
+                            </g>
+
+                            <!-- Moving average illustration -->
+                            <path class="home-chart-line"
+                                  d="M15 170
+                             Q70 158 110 130
+                             T200 95
+                             T285 65
+                             T385 35"
+                                  fill="none"
+                                  stroke="#ff7a18"
+                                  stroke-width="2.5"
+                                  stroke-linecap="round"/>
+
+                        </svg>
+
+                        <span class="home-project-status">
+                    <span class="home-project-status-dot"></span>
+                    In Development
+                </span>
+
+                    </div>
+
+                    <div class="home-project-content">
+
+                <span class="home-project-category">
+                    QUANTITATIVE DEVELOPMENT
+                </span>
+
+                        <h3>QuantForge</h3>
+
+                        <p>
+                            A C++20 financial market analysis project focused
+                            on market data processing, quantitative analysis
+                            and reliable software engineering.
+                        </p>
+
+                        <div class="home-project-technologies">
+
+                    <span>
+                        <i class="devicon-cplusplus-plain colored"></i>
+                        C++20
+                    </span>
+
+                            <span>
+                        <i class="devicon-cmake-plain colored"></i>
+                        CMake
+                    </span>
+
+                            <span>GoogleTest</span>
+                            <span>Market Data</span>
+
+                        </div>
+
+                        <div class="home-project-actions">
+
+                            <button type="button"
+                                    class="home-project-link"
+                                    onclick="showPage('projects')">
+                                View Project →
+                            </button>
+
+                            <a href="https://github.com/JakeGlover777/QuantForge"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="home-project-github"
+                               aria-label="QuantForge source code">
+
+                                <i class="devicon-github-original"></i>
+                                Source
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+
         <!-- TECHNICAL STACK -->
         <div class="skills-section">
 
