@@ -2244,3 +2244,565 @@ body.light .experience-cta {
     }
 
 }
+
+
+/* ========================================
+   ABOUT ME PAGE
+======================================== */
+
+#about {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.about-header {
+    padding-top: 25px;
+    margin-bottom: 45px;
+}
+
+.about-header .section-title {
+    font-size: 48px;
+    margin-bottom: 14px;
+}
+
+.about-header .section-description {
+    max-width: 750px;
+}
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: start;
+    gap: 65px;
+    margin-bottom: 80px;
+}
+
+.about-story h3 {
+    font-size: 36px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin-bottom: 26px;
+}
+
+.about-story p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+.about-status-dot {
+    flex-shrink: 0;
+    width: 9px;
+    height: 9px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #22c55e70;
+}
+
+/* ========================================
+   PERSONAL PROFILE CARD
+======================================== */
+
+.about-profile {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 16px;
+    padding: 30px;
+    transition: border-color 0.3s ease;
+}
+
+.about-profile:hover {
+    border-color: #ff7a18;
+}
+
+.about-profile-label {
+    display: block;
+    color: #ff7a18;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-profile-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 0;
+    border-bottom: 1px solid #292929;
+}
+
+.about-profile-row > i,
+.about-profile-icon {
+    width: 32px;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 26px;
+    color: #ff7a18;
+}
+
+.about-profile-row > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.about-profile-row > div > span {
+    color: #888;
+    font-size: 11px;
+}
+
+.about-profile-row strong {
+    font-size: 14px;
+    font-weight: 550;
+}
+
+.about-profile-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.about-profile-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #303030;
+    background: #1b1b1b;
+    border-radius: 10px;
+    color: inherit;
+    text-decoration: none;
+    font-size: 23px;
+    transition: transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.about-profile-socials a:hover {
+    border-color: #ff7a18;
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+.about-section {
+    margin-bottom: 75px;
+}
+
+.about-section-title {
+    font-size: 34px;
+    letter-spacing: -0.7px;
+    margin-top: 14px;
+    margin-bottom: 28px;
+}
+
+.about-section-description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: -10px;
+    margin-bottom: 28px;
+}
+
+/* ========================================
+   ENGINEERING INTERESTS
+======================================== */
+
+.about-interest-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-interest-card {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-interest-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff7a18;
+    box-shadow: 0 8px 30px rgba(255, 122, 24, 0.05);
+}
+
+.about-interest-card > i {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 22px;
+}
+
+.about-interest-card > svg {
+    width: 40px;
+    height: 40px;
+    color: #ff7a18;
+    margin-bottom: 22px;
+}
+
+.about-interest-card h4 {
+    font-size: 21px;
+    margin-bottom: 14px;
+}
+
+.about-interest-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.about-tags span {
+    background: #1b1b1b;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    padding: 7px 11px;
+    color: #ccc;
+    font-size: 11px;
+    transition: border-color 0.2s ease;
+}
+
+.about-tags span:hover {
+    border-color: #ff7a18;
+}
+
+/* ========================================
+   ENGINEERING PRINCIPLES
+======================================== */
+
+.about-principles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-principle {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 14px;
+    padding: 28px;
+    transition: border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-principle:hover {
+    border-color: #ff7a18;
+    transform: translateY(-4px);
+}
+
+.principle-number {
+    display: block;
+    color: #ff7a18;
+    font-family: monospace;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about-principle h4 {
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.about-principle p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   PERSONAL INTERESTS
+======================================== */
+
+.about-hobbies {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.about-hobby {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 28px 12px;
+    text-align: center;
+    transition: transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.about-hobby:hover {
+    transform: translateY(-5px);
+    border-color: #ff7a18;
+}
+
+.about-hobby > span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 16px;
+    transition: transform 0.3s ease;
+}
+
+.about-hobby:hover > span {
+    transform: scale(1.15);
+}
+
+.about-hobby h4 {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* ========================================
+   CAREER AMBITIONS
+======================================== */
+
+.about-future {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+            120deg,
+            #19130e,
+            #111 65%
+    );
+    border: 1px solid #292929;
+    border-radius: 18px;
+    padding: 45px;
+    margin-bottom: 30px;
+}
+
+.about-future-content {
+    position: relative;
+    z-index: 1;
+    max-width: 780px;
+}
+
+.about-future h3 {
+    font-size: 32px;
+    letter-spacing: -0.7px;
+    margin-top: 16px;
+    margin-bottom: 22px;
+}
+
+.about-future p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.about-future-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.about-future-actions button {
+    cursor: pointer;
+}
+
+.about-future-decoration {
+    position: absolute;
+    right: 35px;
+    bottom: -25px;
+    font-family: monospace;
+    font-size: 200px;
+    font-weight: 700;
+    color: #ff7a18;
+    opacity: 0.045;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* ========================================
+   ABOUT PAGE LIGHT MODE
+======================================== */
+
+body.light .about-profile,
+body.light .about-interest-card,
+body.light .about-principle,
+body.light .about-hobby {
+    background: #fff;
+    border-color: #ddd;
+}
+
+body.light .about-profile:hover,
+body.light .about-interest-card:hover,
+body.light .about-principle:hover,
+body.light .about-hobby:hover {
+    border-color: #ff7a18;
+}
+
+body.light .about-story p,
+body.light .about-availability,
+body.light .about-interest-card p,
+body.light .about-principle p,
+body.light .about-section-description,
+body.light .about-future p,
+body.light .about-profile-row > div > span {
+    color: #666;
+}
+
+body.light .about-profile-row {
+    border-color: #ddd;
+}
+
+body.light .about-profile-label,
+body.light .about-profile-icon,
+body.light .principle-number {
+    color: #b45309;
+}
+
+body.light .about-profile-socials a,
+body.light .about-tags span {
+    background: #f4f4f4;
+    border-color: #ddd;
+    color: #333;
+}
+
+body.light .about-profile-socials a:hover,
+body.light .about-tags span:hover {
+    border-color: #ff7a18;
+}
+
+body.light .about-future {
+    background: linear-gradient(
+            120deg,
+            #fff3e5,
+            #fff 65%
+    );
+    border-color: #ddd;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .about-intro {
+        gap: 35px;
+        grid-template-columns: 1.2fr 1fr;
+    }
+
+    .about-story h3 {
+        font-size: 30px;
+    }
+
+    .about-hobbies {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .about-principle {
+        padding: 22px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-header .section-title {
+        font-size: 36px;
+    }
+
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .about-story h3 {
+        font-size: 28px;
+    }
+
+    .about-story p {
+        font-size: 14px;
+    }
+
+    .about-profile {
+        padding: 22px;
+    }
+
+    .about-section {
+        margin-bottom: 50px;
+    }
+
+    .about-section-title {
+        font-size: 28px;
+    }
+
+    .about-interest-grid,
+    .about-principles {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .about-interest-card {
+        padding: 24px;
+    }
+
+    .about-hobbies {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .about-hobby {
+        padding: 22px 10px;
+    }
+
+    .about-future {
+        padding: 26px;
+    }
+
+    .about-future h3 {
+        font-size: 26px;
+    }
+
+    .about-future-decoration {
+        font-size: 120px;
+        right: 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-profile,
+    .about-profile-socials a,
+    .about-interest-card,
+    .about-principle,
+    .about-hobby,
+    .about-hobby > span,
+    .about-tags span {
+        transition: none !important;
+    }
+
+}
