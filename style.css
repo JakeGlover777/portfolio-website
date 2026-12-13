@@ -4017,3 +4017,12 @@ body.light #home .home-projects-section {
 
 }
 
+/* ========================================
+   DIRECT PROJECT NAVIGATION
+======================================== */
+
+#project-traffic,
+#project-backgammon,
+#project-quantforge {
+    scroll-margin-top: 110px;
+}

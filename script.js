@@ -261,3 +261,43 @@ if (portfolioContactForm) {
     });
 
 }
+
+/* ========================================
+   DIRECT PROJECT NAVIGATION
+======================================== */
+
+function openProject(projectId) {
+
+    showPage('projects');
+
+    requestAnimationFrame(() => {
+
+        const project = document.getElementById(projectId);
+
+        if (!project) {
+            console.warn(`Project not found: ${projectId}`);
+            return;
+        }
+
+        const toggle = project.querySelector(
+            '.view-project-btn[aria-expanded="false"]'
+        );
+
+        if (toggle) {
+            toggle.click();
+        }
+
+        requestAnimationFrame(() => {
+
+            project.scrollIntoView({
+                behavior: window.matchMedia(
+                    '(prefers-reduced-motion: reduce)'
+                ).matches ? 'instant' : 'smooth',
+                block: 'start'
+            });
+
+        });
+
+    });
+
+}
