@@ -301,3 +301,93 @@ function openProject(projectId) {
     });
 
 }
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
+
+const mobileNav = document.getElementById("navbar");
+const mobileNavList = mobileNav.querySelector("ul");
+
+mobileNavList.id = "navigationLinks";
+
+const mobileMenuButton = document.createElement("button");
+
+mobileMenuButton.type = "button";
+mobileMenuButton.className = "mobile-menu-toggle";
+
+mobileMenuButton.setAttribute("aria-label", "Open navigation");
+mobileMenuButton.setAttribute("aria-expanded", "false");
+mobileMenuButton.setAttribute("aria-controls", "navigationLinks");
+
+mobileMenuButton.innerHTML = `
+    <span class="mobile-menu-label">Menu</span>
+    <span class="hamburger-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+    </span>
+`;
+
+mobileNav.prepend(mobileMenuButton);
+mobileNav.classList.add("mobile-ready");
+
+function setMobileMenu(isOpen) {
+
+    mobileNav.classList.toggle("menu-open", isOpen);
+
+    mobileMenuButton.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+    mobileMenuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    mobileMenuButton.querySelector(
+        ".mobile-menu-label"
+    ).textContent = isOpen ? "Close" : "Menu";
+
+}
+
+mobileMenuButton.addEventListener("click", () => {
+
+    setMobileMenu(
+        !mobileNav.classList.contains("menu-open")
+    );
+
+});
+
+mobileNavList.querySelectorAll("button, a").forEach(link => {
+
+    link.addEventListener("click", () => {
+        setMobileMenu(false);
+    });
+
+});
+
+document.addEventListener("click", event => {
+
+    if (!mobileNav.contains(event.target)) {
+        setMobileMenu(false);
+    }
+
+});
+
+document.addEventListener("keydown", event => {
+
+    if (
+        event.key === "Escape" &&
+        mobileNav.classList.contains("menu-open")
+    ) {
+        setMobileMenu(false);
+        mobileMenuButton.focus();
+    }
+
+});
+
+window.matchMedia("(max-width: 768px)")
+    .addEventListener("change", () => {
+        setMobileMenu(false);
+    });

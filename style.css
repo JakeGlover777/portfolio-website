@@ -4026,3 +4026,636 @@ body.light #home .home-projects-section {
 #project-quantforge {
     scroll-margin-top: 110px;
 }
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+.mobile-menu-toggle {
+    display: none;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+.page,
+.hero-content,
+.developer-card,
+.portfolio-card,
+.experience-card {
+    min-width: 0;
+}
+
+/* ========================================
+   TABLET LAYOUT
+======================================== */
+
+@media (max-width: 1024px) {
+
+    main {
+        padding: 110px 36px 60px;
+    }
+
+    .hero-grid {
+        gap: 32px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(42px, 6vw, 64px);
+    }
+
+    .developer-card {
+        max-width: 100%;
+    }
+
+    footer {
+        gap: 30px;
+    }
+
+}
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
+
+@media (max-width: 768px) {
+
+    nav,
+    nav.scrolled,
+    body.contact-active nav {
+        position: fixed;
+        top: 12px;
+        left: auto;
+        right: 16px !important;
+        width: auto;
+        max-width: calc(100% - 32px);
+        padding: 8px 14px;
+        border-radius: 12px;
+        transform: none !important;
+        transition: none;
+    }
+
+    nav.mobile-ready .mobile-menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 40px;
+        font-size: 14px;
+        font-weight: 600;
+        opacity: 1;
+        color: inherit;
+    }
+
+    .hamburger-icon {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 22px;
+        height: 24px;
+    }
+
+    .hamburger-icon span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        border-radius: 4px;
+        background: currentColor;
+        transition: transform 0.25s ease,
+        opacity 0.25s ease;
+    }
+
+    nav.mobile-ready ul {
+        display: none;
+    }
+
+    nav.mobile-ready.menu-open {
+        width: 240px;
+    }
+
+    nav.menu-open .mobile-menu-toggle {
+        width: 100%;
+    }
+
+    nav.mobile-ready.menu-open ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid #292929;
+    }
+
+    nav.menu-open li {
+        width: 100%;
+    }
+
+    nav.menu-open li button {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        padding: 12px;
+        text-align: left;
+        font-size: 14px;
+        border-radius: 8px;
+        opacity: 1;
+    }
+
+    nav.menu-open li button:hover {
+        background: rgba(255, 122, 24, 0.08);
+        color: #ff7a18;
+    }
+
+    nav.menu-open .hamburger-icon span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    nav.menu-open .hamburger-icon span:nth-child(2) {
+        opacity: 0;
+    }
+
+    nav.menu-open .hamburger-icon span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    body.light nav.menu-open ul {
+        border-color: #ddd;
+    }
+
+    /* ========================================
+       GENERAL MOBILE LAYOUT
+    ======================================== */
+
+    main {
+        padding: 88px 20px 48px;
+        min-height: 100vh;
+    }
+
+    .page {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: clamp(36px, 9vw, 48px);
+        letter-spacing: -1.5px;
+    }
+
+    .section-title,
+    .projects-header .section-title,
+    .experience-header .section-title,
+    .about-header .section-title,
+    #contact .contact-header .section-title,
+    #uses .uses-header .section-title {
+        font-size: clamp(28px, 7vw, 36px);
+        line-height: 1.2;
+    }
+
+    .section-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* ========================================
+       HOMEPAGE
+    ======================================== */
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        padding: 16px 0;
+    }
+
+    .hero-title {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .hero-content .desc {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .availability {
+        font-size: 12px;
+        flex-wrap: wrap;
+    }
+
+    .availability-dot {
+        flex-shrink: 0;
+    }
+
+    .resume-actions {
+        gap: 10px;
+    }
+
+    .resume-actions .btn {
+        min-height: 44px;
+        font-size: 13px;
+    }
+
+    .developer-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .editor-header {
+        padding: 14px 16px;
+        font-size: 11px;
+    }
+
+    .editor-filename {
+        min-width: 0;
+    }
+
+    .developer-code {
+        max-width: 100%;
+        padding: 18px 14px;
+        font-size: 11px;
+        line-height: 1.8;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* ========================================
+       HOMEPAGE PROJECTS
+    ======================================== */
+
+    #home .home-projects-section {
+        margin-top: 44px;
+        margin-bottom: 48px;
+    }
+
+    #home .home-projects-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    #home .home-projects-heading {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #home .home-project-card {
+        min-width: 0;
+        width: 100%;
+    }
+
+    #home .home-project-content h3 {
+        font-size: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    #home .home-project-link,
+    #home .home-project-github,
+    #home .home-projects-view-all {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    /* ========================================
+       TECHNICAL STACK
+    ======================================== */
+
+    .skills-section {
+        margin-top: 44px;
+        margin-bottom: 48px;
+    }
+
+    .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .skill-card {
+        padding: 20px;
+        min-width: 0;
+    }
+
+    .skill-tags {
+        gap: 8px;
+    }
+
+    .skill-tags span {
+        font-size: 12px;
+        padding: 9px 11px;
+        max-width: 100%;
+    }
+
+    .skill-tags i {
+        font-size: 19px;
+    }
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    .portfolio-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .portfolio-card {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .portfolio-featured {
+        grid-column: auto;
+    }
+
+    .portfolio-title-row {
+        align-items: flex-start;
+    }
+
+    .portfolio-title-row h3,
+    .portfolio-featured .portfolio-title-row h3 {
+        font-size: 22px;
+        overflow-wrap: anywhere;
+    }
+
+    .portfolio-description,
+    .portfolio-details p,
+    .portfolio-details li {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .view-project-btn,
+    .source-code-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 13px;
+    }
+
+    #project-traffic,
+    #project-backgammon,
+    #project-quantforge {
+        scroll-margin-top: 85px;
+    }
+
+    /* ========================================
+       EXPERIENCE PAGE
+    ======================================== */
+
+    .career-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .career-stat {
+        min-width: 0;
+        padding: 16px;
+    }
+
+    .career-stat h3 {
+        font-size: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .experience-timeline {
+        margin-left: 6px;
+        padding-left: 20px;
+    }
+
+    .timeline-marker {
+        left: -26px;
+    }
+
+    .experience-card {
+        padding: 18px;
+    }
+
+    .experience-card h3 {
+        font-size: 21px;
+        overflow-wrap: anywhere;
+    }
+
+    .degree-result {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .experience-cta {
+        padding: 22px;
+    }
+
+    .experience-cta .btn {
+        white-space: normal;
+        min-height: 44px;
+    }
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    .about-profile,
+    .about-interest-card,
+    .about-principle,
+    .about-hobby,
+    .about-future {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .about-profile-socials {
+        flex-wrap: wrap;
+    }
+
+    /* ========================================
+       USES PAGE
+    ======================================== */
+
+    #uses .uses-computer-grid,
+    #uses .uses-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    #uses .uses-card,
+    #uses .uses-computer-card {
+        min-width: 0;
+        padding: 20px;
+    }
+
+    #uses .uses-spec-row {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    #uses .uses-spec-row strong {
+        overflow-wrap: anywhere;
+    }
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    #contact .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    #contact .contact-form-card,
+    #contact .contact-availability {
+        min-width: 0;
+        padding: 20px;
+    }
+
+    #contact .contact-method-text {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    #contact .contact-field input,
+    #contact .contact-field select,
+    #contact .contact-field textarea {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    #contact .contact-submit {
+        min-height: 48px;
+    }
+
+    #contact .contact-cv {
+        flex-wrap: wrap;
+    }
+
+    #contact .contact-cv-content {
+        min-width: 0;
+    }
+
+    #contact .contact-cv-button {
+        min-height: 44px;
+    }
+
+    /* ========================================
+       FOOTER
+    ======================================== */
+
+    footer {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 36px 20px 24px;
+        gap: 30px;
+    }
+
+    .footer-left,
+    .footer-middle,
+    .footer-right {
+        min-width: 0;
+    }
+
+    .footer-right {
+        max-width: 100%;
+        justify-self: stretch;
+    }
+
+    .footer-middle button {
+        min-height: 44px;
+        margin: 0;
+    }
+
+    .status-box {
+        min-height: 50px;
+    }
+
+    .copyright {
+        line-height: 1.7;
+    }
+
+}
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 380px) {
+
+    main {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .hero-title {
+        font-size: 21px;
+    }
+
+    .resume-actions {
+        flex-direction: column;
+    }
+
+    .resume-actions .btn {
+        width: 100%;
+    }
+
+    .career-summary {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .portfolio-card,
+    .experience-card,
+    .skill-card {
+        padding: 14px;
+    }
+
+    .developer-code {
+        font-size: 10px;
+    }
+
+    .experience-timeline {
+        padding-left: 16px;
+    }
+
+    .timeline-marker {
+        left: -22px;
+    }
+
+    footer {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+}
+
+/* ========================================
+   TOUCH DEVICE OPTIMISATION
+======================================== */
+
+@media (hover: none) {
+
+    .btn:hover,
+    .skill-card:hover,
+    .portfolio-card:hover,
+    .experience-card:hover,
+    .career-stat:hover,
+    #home .home-project-card:hover,
+    #home .home-project-card:hover .home-project-visual svg,
+    #uses .uses-card:hover,
+    #uses .uses-computer-card:hover {
+        transform: none;
+    }
+
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hamburger-icon span {
+        transition: none;
+    }
+
+    #contact .contact-status-dot {
+        animation: none;
+    }
+
+}
