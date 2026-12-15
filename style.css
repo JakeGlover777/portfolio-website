@@ -4659,3 +4659,17 @@ video {
     }
 
 }
+
+/* ========================================
+   ACCESSIBILITY - COPYRIGHT CONTRAST
+======================================== */
+
+body.dark .copyright,
+body.dark .copyright #year {
+    color: #a3a3a3;
+}
+
+body.light .copyright,
+body.light .copyright #year {
+    color: #595959;
+}
