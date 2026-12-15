@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://jakeglover777.github.io/portfolio-website/sitemap.xml
